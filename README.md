@@ -16,7 +16,7 @@
 
 ## About
 
-**KALI LINUX TERMINAL OPERATOR** is a custom-developed Discord bot designed to provide interactive commands, specialized features, server utilities and entertainment.
+**KALI LINUX TERMINAL OPERATOR** is a custom-developed Discord bot designed to provide interactive commands, specialized features, battlepasses, hats for collection, server utilities and entertainment.
 
 The project combines multiple systems into one Discord bot, with a focus on functionality, customization and continuous development.
 
@@ -28,6 +28,9 @@ The project combines multiple systems into one Discord bot, with a focus on func
 - **Server Utilities** — Debugging and information commands.
 - **Updates System** — Version announcements and development information.
 - **Message Detection** — Additional message-based functionality.
+- **"Listen To Suno Songs" service** - You can listen my songs on Suno directly in any voice chat for free!
+- **KaliHats for Collection** - Hats coloured in different nuances you can collect in a certain way.
+- **KaliCoins** - In-bot currency which you can earn by collecting a battlepass or normal KaliHats. You can spend them on exclusive PhenixGPT questions and exclusive tracks in the Listen To Suno Songs service.
 
 ## Commands
 
@@ -39,6 +42,9 @@ The project combines multiple systems into one Discord bot, with a focus on func
 | `/phenixgpt` | Opens the PhenixGPT question system. |
 | `/updates` | Displays the latest bot updates. |
 | `/playerfinishkahoot` | Provides the Kahoot-related functionality. |
+| `/kalicoins` | Use to see your balance. |
+| `/kalihat-inventory`, `/kalihat-collection`, `/kalihat-stats`, `/kalihat-setup` | Commands for KaliHat functionality. |
+| `/kalipass-status`, `/kalipass-convert`, `/kalipass-nuke` | Commands for our custom battlepass. |
 
 Some features are restricted to designated Discord servers.
 
@@ -51,7 +57,7 @@ Some features are restricted to designated Discord servers.
 
 ## Version Information
 
-**Current version: 1.0.5**
+**Current version: 1.1.3**
 
 The bot is continuously maintained and updated with new features, improvements and bug fixes.
 
