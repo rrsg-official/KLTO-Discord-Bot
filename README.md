@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active-brightgreen" />
-  <img src="https://img.shields.io/badge/Version-1.0.5-blue" />
+  <img src="https://img.shields.io/badge/Version-1.1.3-blue" />
   <img src="https://img.shields.io/badge/Platform-Discord-5865F2" />
   <img src="https://img.shields.io/badge/Runtime-Node.js-green" />
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red" />
