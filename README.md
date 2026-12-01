@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Platform-Discord-5865F2" />
   <img src="https://img.shields.io/badge/Runtime-Node.js-green" />
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red" />
+  <img src="https://img.shields.io/badge/Index.js%20Version-1.10.2"/>
 </p>
 
 ---
